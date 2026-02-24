@@ -1,0 +1,22 @@
+name: snam_gno_gnim_nissit
+description: Student housing & roommate app for Cambodia (Snam Gno gnim Nissit)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Fonts declared via google_fonts package - no asset declaration needed
